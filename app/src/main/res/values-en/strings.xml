@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Year Month Wheel</string>
+    <string name="screen_title">Year-Month Range</string>
+    <string name="screen_subtitle">Jetpack Compose Dual-Wheel Picker Demo</string>
+    <string name="label_start_date">Start Date</string>
+    <string name="label_end_date">End Date</string>
+    <string name="label_selected_range">Selected Span</string>
+    <string name="action_select_start">Select Start Month</string>
+    <string name="action_select_end">Select End Month</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_reset">Reset to Current Year</string>
+    <string name="year_format">%d</string>
+    <string name="month_format">Month %d</string>
+    <string name="year_month_format">%1$d-%2$02d</string>
+    <string name="duration_years_months">%1$d yr %2$d mo (%3$d months inclusive)</string>
+    <string name="duration_months_only">%1$d months inclusive</string>
+    <string name="wheel_options_title">Picker Options</string>
+    <string name="option_cyclic_month">Cyclic Month Wheel</string>
+    <string name="option_cyclic_month_desc">Wrap seamlessly between December and January</string>
+    <string name="option_haptic_feedback">Haptic Tick Feedback</string>
+    <string name="option_haptic_feedback_desc">Subtle haptic tick as wheel items snap</string>
+    <string name="range_adjusted_notice">Range adjusted automatically so start is not after end</string>
+    <string name="cd_year_wheel">Year wheel</string>
+    <string name="cd_month_wheel">Month wheel</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">年月双滚轮选择器</string>
+    <string name="screen_title">年月区间选择</string>
+    <string name="screen_subtitle">Jetpack Compose 双滚轮弹窗组件演示</string>
+    <string name="label_start_date">起始年月</string>
+    <string name="label_end_date">结束年月</string>
+    <string name="label_selected_range">已选时间跨度</string>
+    <string name="action_select_start">选择起始年月</string>
+    <string name="action_select_end">选择结束年月</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_confirm">确定</string>
+    <string name="action_reset">重置为当年区间</string>
+    <string name="year_format">%d年</string>
+    <string name="month_format">%d月</string>
+    <string name="year_month_format">%1$d年%2$d月</string>
+    <string name="duration_years_months">共 %1$d 年 %2$d 个月（含起止共 %3$d 个月）</string>
+    <string name="duration_months_only">共 %1$d 个月</string>
+    <string name="wheel_options_title">交互配置</string>
+    <string name="option_cyclic_month">月份循环滚动</string>
+    <string name="option_cyclic_month_desc">滚至 12 月后可无缝循环回 1 月</string>
+    <string name="option_haptic_feedback">刻度触觉反馈</string>
+    <string name="option_haptic_feedback_desc">滚动切换刻度时提供轻微震动反馈</string>
+    <string name="range_adjusted_notice">已自动调整区间以保证起始年月不晚于结束年月</string>
+    <string name="cd_year_wheel">年份滚轮</string>
+    <string name="cd_month_wheel">月份滚轮</string>
+</resources>
