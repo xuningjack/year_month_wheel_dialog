@@ -1,0 +1,8 @@
+# Exclude generated Gradle Wrapper scripts from GitHub Linguist stats
+gradlew linguist-generated=true
+gradlew.bat linguist-generated=true
+gradle/** linguist-generated=true
+
+# Ensure Kotlin source and Gradle Kotlin DSL files are counted as Kotlin
+*.kt linguist-language=Kotlin linguist-detectable=true
+*.kts linguist-language=Kotlin linguist-detectable=true
